@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+<div id="gameScreen" class="container">
+
+    <header class="top-bar">
+
+        <div class="stat" id="chickenStat">
+            <span id="chickens">0</span>
+        </div>
+
+        <div class="stat" id="moneyStat">
+            $<span id="money">0</span>
+        </div>
+
+        <div class="stat" id="eggStat">
+            <span id="eggs">0</span>
+        </div>
+
+    </header>
+
+
+    <main class="game-area">
+
+        <div class="actions">
+
+            <button onclick="sellEggs()">
+                Sell Eggs
+            </button>
+
+            <button onclick="buyChicken()">
+                Buy Chicken
+                <center>$<span id="chickenCost">2</span></center>
+            </button>
+
+            <button onclick="openUpgrades()">
+                Upgrades
+            </button>
+
+            <button id="autoSellBtn" onclick="toggleAutoSell()">
+                Auto Sell: <span id="autoSell">OFF</span>
+            </button>
+
+        </div>
+
+    </main>
+
+
+</div>
+
+<div id="upgradeScreen" class="container" style="display:none;">
+    <h2>Upgrades</h2>
+
+    <div class="upgrade-item">
+        <span>Better Production <span id="EggProductionLevel">0</span>/10</span>
+        <span><span id="EggProductionCost">50</span></span>
+        <button id="buyEggProduction" onclick="buyUpgrade('EggProduction')">Buy</button>
+    </div>
+
+    <div class="upgrade-item">
+        <span>Golden Egg <span id="GoldenEggLevel">0</span>/10</span>
+        <span><span id="GoldenEggCost">50</span></span>
+        <button id="buyGoldenEgg" onclick="buyUpgrade('GoldenEgg')">Buy</button>
+    </div>
+
+    <div class="upgrade-item">
+        <span>Auto Sell <span id="AutoSellLevel">0</span>/1</span>
+        <span><span id="AutoSellCost">50</span></span>
+        <button id="buyAutoSell" onclick="buyUpgrade('AutoSell')">Buy</button>
+    </div>
+
+    <button class="back-btn" onclick="goBack()">Back</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

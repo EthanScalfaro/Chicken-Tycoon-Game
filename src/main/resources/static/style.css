@@ -1,0 +1,192 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url('farm.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 100%;
+    padding: 40px 100px 0 100px;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+    background-color: transparent;
+}
+
+/* Large stat boxes at top */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 40px;
+    width: 100%;
+}
+
+.stat {
+    flex: 1;
+    font-weight: bold;
+    font-size: 48px;
+    color: #2e2e2e;
+    background-color: #949494;
+    padding: 200px 20px;
+    text-align: center;
+    border: 2px solid #454545;
+    border-bottom: 2px solid #454545;
+    border-radius: 15px;
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+
+#chickenStat {
+    background-image: linear-gradient(rgba(148, 148, 148, 0.7), rgba(148, 148, 148, 0.7)), url('chicken.png');
+    background-size: 85%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#moneyStat {
+    background-image: linear-gradient(rgba(148, 148, 148, 0.7), rgba(148, 148, 148, 0.7)), url('money.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#eggStat {
+    background-image: linear-gradient(rgba(148, 148, 148, 0.7), rgba(148, 148, 148, 0.7)), url('egg.png');
+    background-size: 95%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Buttons below stats */
+.game-area {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.actions {
+    display: flex;
+    flex-direction: row;  /* was column */
+    gap: 15px;
+}
+
+/* Buttons styling */
+.actions button {
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #949494;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.actions button:hover {
+    background-color: #d2691e; /* chocolate */
+}
+
+#upgradeScreen .upgrade-item {
+        flex: 1;
+        font-weight: bold;
+        font-size: 48px;
+        color: #2e2e2e;
+        background-color: #949494;
+        padding: 200px 20px;
+        text-align: center;
+        border: 2px solid #454545;
+        border-bottom: 2px solid #454545;
+        border-radius: 15px;
+        text-shadow:
+            -1px -1px 0 #000,
+             1px -1px 0 #000,
+            -1px  1px 0 #000,
+             1px  1px 0 #000;
+}
+
+.upgrade-item span {
+    font-size: 14px;
+    font-weight: bold;
+    color: #8b4513;
+}
+
+#upgradeScreen .upgrade-item button {
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #949494;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.upgrade-item button:hover {
+    background-color: #d2691e;
+}
+
+#upgradeScreen .upgrade-item button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    color: #999;
+}
+
+#upgradeScreen .upgrade-item button:not(:disabled) {
+    background-color: #f4a460;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* Upgrades screen title */
+#upgradeScreen h2 {
+    text-align: center;
+    color: #8b4513;
+    margin-bottom: 15px;
+}
+
+/* Back button */
+.back-btn {
+    display: block;
+    margin: 15px auto 0;
+    padding: 8px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #8b4513;
+    background-color: #949494;
+    border: 2px solid #454545;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #949494;
+    color: #fff;
+}
+
+#upgradeScreen > button:hover {
+    background-color: #454545;
+    color: #fff;
+}
+
+
